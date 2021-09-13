@@ -24,7 +24,7 @@
 * Ved hvert “run” kan brugeren møde forskellige fjender og powerups, så hvert spil bliver unikt. Så kan man planlægge sin rejse anderledes hver gang man starter spillet.
 
 
-### **7# User story “Boss” **
+### **7# User story “Boss”**
 * Spilleren skal kunne kæmpe mod en boss i slutningen af spillet. 
 
 
@@ -32,7 +32,7 @@
 * Brugeren skal få mønter som de kan bruge til at købe ting i et butiks rum. 
 
 
-### **9# User story “Feedback” **
+### **9# User story “Feedback"**
 * Brugeren skal kunne mærke de ting som han/hun gør. Hvis der tages skade skal man vide det i form af et lille ryst i skærmen. Når fjender dør skal der være en lille eksplosion så man ved at de er døde. 
 
 
