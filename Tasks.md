@@ -1,5 +1,7 @@
 # Tasks
 
+En anden version af samme tasks kan findes her:
+
 ## Task 1# “Player appearance”
 ### 1# User Story “Player” 
 Man skal kunne se spilleren og hvad den laver.
