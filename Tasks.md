@@ -1,6 +1,7 @@
 # Tasks
 
 En anden version af samme tasks kan findes her:
+https://github.com/janusschnabl/Rouge-projekt/projects/3
 
 ## Task 1# “Player appearance”
 ### 1# User Story “Player” 
